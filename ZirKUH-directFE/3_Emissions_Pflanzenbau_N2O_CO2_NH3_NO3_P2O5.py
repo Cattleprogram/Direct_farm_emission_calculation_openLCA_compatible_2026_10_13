@@ -74,7 +74,7 @@ print(flows_def.head())
 # Emission factors for the emissions from fertiliser application
 #  according to the EU PEF guidelines 2021
 EF = {
-    "N2O_direct": 0.022,  # kg N2O-N / kg N applied
+    "N2O_direct": 0.022,  # kg N2O / kg N applied
     "NO3": 1.33,  # kg NO3-N / kg N applied
     "P2O5": 1,  # kg P2O5 / kg P2O5 applied. Previously the factor was 0.02, but that is
     # wrong, because the soil compartment is chosen and leaching and run-off then remain part of the impact assessment method.
